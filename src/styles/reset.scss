@@ -1,0 +1,208 @@
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  box-sizing: border-box;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: '';
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+* {
+  font-size: 28px;
+  color: $font-color;
+  box-sizing: border-box;
+  font-family: PingFang SC, monospace, SF Pro SC, SF Pro Text, SF Pro Icons, Verdana, Arial, /*'微软雅黑',*/ 宋体;
+}
+
+.hx-container {
+  width: 832px;
+  float: left;
+}
+
+.font-number {
+  font-size: $size44;
+  &-color-primary {
+    color: $font-color-number-primary;
+  }
+  &-color-light {
+    color: $font-color-number-light;
+  }
+}
+
+.hx-btn {
+  height: 64px;
+  line-height: 64px;
+  padding: 0 14px;
+  background-color: transparent;
+  color: #fff;
+  @include border($color: transparent);
+  font-size: $size24;
+  border-radius: 4px;
+  cursor: pointer;
+  pointer-events: initial;
+
+  &-small {
+    height: 50px;
+    line-height: 50px;
+  }
+
+  @each $name, $color, $background in (watch, $border-btn-color-watch), (add, $border-btn-color-add) {
+    &-#{$name} {
+      color: $color;
+      @include border($color: $color);
+      background-color: $background;
+    }
+  }
+
+  &-primary {
+    width: 102px;
+    color: #fff;
+    border-color: $border-btn-color-primary;
+    background-color: $border-btn-color-primary;
+    border-radius: 8px;
+  }
+}
+
+.hx-tag {
+  width: 52px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  color: $font-color-black !important;
+  border-radius: 4px;
+}
+
+.hx-space {
+  .module-box {
+    margin-bottom: 0 !important;
+  }
+}
+
+.charts-main {
+  pointer-events: initial;
+}

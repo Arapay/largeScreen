@@ -1,0 +1,94 @@
+.el-table,
+.el-table__expanded-cell {
+  background-color: transparent !important;
+}
+.el-table th,
+.el-table tr,
+.el-table td {
+  background-color: transparent !important;
+  font-size: $size28;
+  border-bottom: none !important;
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td {
+  background: $background-color-table !important;
+}
+
+.el-form-item__label {
+  color: $font-color !important;
+  font-size: $size28 !important;
+  line-height: 64px !important;
+}
+
+.el-form .el-input__inner,
+.hx-model .el-input__inner,
+.video-frame .el-input__inner,
+.el-form .el-range-input {
+  height: 64px !important;
+  line-height: 64px !important;
+  background: transparent !important;
+  border: 2px solid #4b8bd1 !important;
+  border-radius: 8px !important;
+  color: $font-color !important;
+  font-size: $size28 !important;
+  pointer-events: initial !important;
+}
+.el-form .el-range-input {
+  border: none !important;
+}
+.el-form .el-button {
+  pointer-events: initial !important;
+  font-size: $size28 !important;
+}
+.el-date-editor .el-range__icon {
+  font-size: $size28 !important;
+  line-height: 52px !important;
+}
+.el-range-separator {
+  color: #fff !important;
+  font-size: $size28 !important;
+  line-height: 52px !important;
+  width: 10% !important;
+}
+.time-select-item {
+  color: $font-color-black !important;
+  pointer-events: initial !important;
+}
+
+.el-pagination {
+  pointer-events: initial !important;
+  font-size: $size28 !important;
+}
+
+.el-icon {
+  color: $font-color-black !important;
+}
+
+.el-date-table td span {
+  color: $font-color-black !important;
+}
+
+.el-picker-panel button span {
+  color: $font-color-black !important;
+}
+
+.el-tree {
+  font-size: $size28 !important;
+  // background: transparent !important;
+
+  .el-tree-node__content {
+    height: 52px;
+  }
+  .el-tree-node__expand-icon {
+    font-size: $size24;
+    padding: 12px !important;
+  }
+  .el-tree-node__label {
+    color: $font-color-black;
+    font-size: $size28;
+  }
+}
+
+.el-date-range-picker__header * {
+  color: black;
+}

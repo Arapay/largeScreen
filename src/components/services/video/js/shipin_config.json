@@ -1,0 +1,735 @@
+{
+  "urls": {
+    "中学-东门卫-向外": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%240&substream=2" },
+    "中学-东门卫-向内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%241&substream=2" },
+    "中学-东门卫室内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%242&substream=2" },
+    "中学-围墙东门卫-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%243&substream=2" },
+    "中学-围墙东北角-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%244&substream=2" },
+    "中学-围墙东北角-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%245&substream=2" },
+    "中学-围墙北-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%246&substream=2" },
+    "中学-围墙被-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%247&substream=2" },
+    "中学-北门卫-向外": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%248&substream=2" },
+    "中学-北门卫室内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%249&substream=2" },
+    "中学-北门卫室-向内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2410&substream=2" },
+    "中学-体育场东北角-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2411&substream=2" },
+    "中学-舞蹈室西北-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2412&substream=2" },
+    "中学-舞蹈室西南-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2413&substream=2" },
+    "中学-南通道-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2414&substream=2" },
+    "中学-围墙体育场北-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2415&substream=2"
+    },
+    "中学-围墙体育场南-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2416&substream=2"
+    },
+    "中学-体育场东南角-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2417&substream=2" },
+    "中学-围墙篮球场南-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2418&substream=2"
+    },
+    "中学-围墙篮球场南-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2419&substream=2"
+    },
+    "中学-围墙篮球场南-东北": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2420&substream=2"
+    },
+    "中学-风雨操场南-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2421&substream=2" },
+    "中学-风雨操场南-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2422&substream=2" },
+    "中学-围墙东南角-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2423&substream=2" },
+    "中学-围墙东南角-北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2424&substream=2" },
+    "中学-围墙东门卫-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2425&substream=2" },
+    "礼堂1F-管理室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2426&substream=2" },
+    "礼堂1F-北通道西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2427&substream=2" },
+    "礼堂1F-北门西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2428&substream=2" },
+    "礼堂1F-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2429&substream=2" },
+    "礼堂1F-报告厅西北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2430&substream=2" },
+    "礼堂1F-北门东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2431&substream=2" },
+    "礼堂1F-北通道东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2432&substream=2" },
+    "礼堂1F-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2433&substream=2" },
+    "礼堂1F-报告厅东北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2434&substream=2" },
+    "礼堂1F-报告厅西南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2435&substream=2" },
+    "礼堂1F-西通道": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2436&substream=2" },
+    "礼堂1F-西门厅": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2437&substream=2" },
+    "礼堂1F-操场西北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2438&substream=2" },
+    "礼堂1F-报告厅东南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2439&substream=2" },
+    "礼堂1F-东通道": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2440&substream=2" },
+    "礼堂1F-东门厅": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2441&substream=2" },
+    "礼堂1F-操场东北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2442&substream=2" },
+    "礼堂1F-操场西南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2443&substream=2" },
+    "礼堂1F-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2444&substream=2" },
+    "礼堂1F-南门西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2445&substream=2" },
+    "礼堂1F-南门东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2446&substream=2" },
+    "礼堂1F-东南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2447&substream=2" },
+    "礼堂1F-东南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2448&substream=2" },
+    "礼堂1F-消控室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2449&substream=2" },
+    "礼堂1F-广播室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2450&substream=2" },
+    "礼堂2F-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2451&substream=2" },
+    "礼堂2F-北走廊": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2452&substream=2" },
+    "礼堂2F-西空中花园": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2453&substream=2" },
+    "礼堂2F-会议室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2454&substream=2" },
+    "礼堂2F-休息室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2455&substream=2" },
+    "礼堂2F-西通道": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2456&substream=2" },
+    "礼堂2F-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2457&substream=2" },
+    "礼堂2F-南走廊": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2458&substream=2" },
+    "礼堂2F-东南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2459&substream=2" },
+    "礼堂2F-东过道": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2460&substream=2" },
+    "礼堂2F-东空中花园": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2461&substream=2" },
+    "礼堂2F-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000000%2462&substream=2" },
+    "中学1楼-西过道西北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%240&substream=2" },
+    "中学1楼-西北楼梯后门": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%241&substream=2" },
+    "中学1楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%242&substream=2" },
+    "中学1楼-西北楼梯口-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%243&substream=2"
+    },
+    "中学1楼-西北楼梯口-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%244&substream=2"
+    },
+    "中学1楼-西通道东北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%245&substream=2" },
+    "中学1楼-中庭西北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%246&substream=2" },
+    "中学1楼-西过道北走廊": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%247&substream=2" },
+    "中学1楼-西北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%248&substream=2" },
+    "中学1楼-北通道-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%249&substream=2" },
+    "中学1楼-北通道-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2410&substream=2" },
+    "中学1楼-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2411&substream=2" },
+    "中学1楼-中庭东北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2412&substream=2" },
+    "中学1楼-东北楼梯后门": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2413&substream=2" },
+    "中学1楼-图书馆1": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2414&substream=2" },
+    "中学1楼-图书馆2": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2415&substream=2" },
+    "中学1楼-图书馆3": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2416&substream=2" },
+    "中学1楼-图书馆4": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2417&substream=2" },
+    "中学1楼-图书馆后门": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2418&substream=2" },
+    "中学1楼-东过道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2419&substream=2" },
+    "中学1楼-图书馆5": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2420&substream=2" },
+    "中学1楼-档案室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2421&substream=2" },
+    "中学1楼-资料室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2422&substream=2" },
+    "中学1楼-东楼梯后门": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2423&substream=2" },
+    "中学1楼-东楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2424&substream=2" },
+    "中学1楼-东走道向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2425&substream=2" },
+    "中学1楼-东走道向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2426&substream=2" },
+    "中学1楼-东南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2427&substream=2" },
+    "中学1楼-德育展览处东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2428&substream=2" },
+    "中学1楼-德育展览处通道东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2429&substream=2"
+    },
+    "中学1楼-德育展览处通道西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2430&substream=2"
+    },
+    "中学1楼-德育展览处西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2431&substream=2" },
+    "中学1楼-南通道东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2432&substream=2" },
+    "中学1楼-东南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2433&substream=2" },
+    "中学1楼-中庭东南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2434&substream=2" },
+    "中学1楼-南走廊-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2435&substream=2" },
+    "中学1楼-南走廊-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2436&substream=2" },
+    "中学1楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2438&substream=2" },
+    "中学1楼-西过道南走廊": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2439&substream=2" },
+    "中学1楼-南通道西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2440&substream=2" },
+    "中学1楼-西南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2441&substream=2" },
+    "中学1楼-中庭西南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2442&substream=2" },
+    "中学1楼-舞蹈教室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2443&substream=2" },
+    "中学1楼-西通道东南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2444&substream=2" },
+    "中学1楼-西通道西南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2445&substream=2" },
+    "中学2楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2446&substream=2" },
+    "中学2楼-西北楼梯口向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2447&substream=2"
+    },
+    "中学2楼-西北楼梯口向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2448&substream=2"
+    },
+    "中学2楼-西北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2449&substream=2" },
+    "中学2楼-西走廊-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2450&substream=2" },
+    "中学2楼-西走廊-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2451&substream=2" },
+    "中学2楼-北过道-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2452&substream=2" },
+    "中学2楼-北过道-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2453&substream=2" },
+    "中学2楼-西北楼梯口": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2454&substream=2" },
+    "中学2楼-教师阅览室1": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2455&substream=2" },
+    "中学2楼-教师阅览室2": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2456&substream=2" },
+    "中学2楼-教师阅览室3": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2457&substream=2" },
+    "中学2楼-教师阅览室4": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2458&substream=2" },
+    "中学2楼-教师阅览室5": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2459&substream=2" },
+    "中学2楼-教师阅览室6": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2460&substream=2" },
+    "中学2楼-教师阅览室7": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2461&substream=2" },
+    "中学2楼-教师阅览室8": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2462&substream=2" },
+    "中学2楼-教师阅览室9": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2463&substream=2" },
+    "中学2楼-教师阅览室10": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2464&substream=2" },
+    "中学2楼-教师阅览室11": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2465&substream=2" },
+    "中学2楼-教师阅览室12": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2466&substream=2" },
+    "中学2楼-教师阅览室13": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2467&substream=2" },
+    "中学2楼-西走道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2468&substream=2" },
+    "中学2楼-会计室1": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2469&substream=2" },
+    "中学2楼-会计室2": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2470&substream=2" },
+    "中学2楼-西走道-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2471&substream=2" },
+    "中学2楼-西走道-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2472&substream=2" },
+    "中学2楼-小会议室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2473&substream=2" },
+    "中学2楼-党建中心": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2474&substream=2" },
+    "中学2楼-东南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2475&substream=2" },
+    "中学2楼-西楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2476&substream=2" },
+    "中学2楼-南走廊-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2477&substream=2" },
+    "中学2楼-南走廊-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2478&substream=2" },
+    "中学2楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2479&substream=2" },
+    "中学2楼-西南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2480&substream=2" },
+    "中学3楼-微机室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2481&substream=2" },
+    "中学3楼-微机室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2482&substream=2" },
+    "中学3楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2483&substream=2" },
+    "中学3楼-西北楼梯口-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2484&substream=2"
+    },
+    "中学3楼-西北楼梯口-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2485&substream=2"
+    },
+    "中学3楼-西北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2486&substream=2" },
+    "中学3楼-西走廊-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2487&substream=2" },
+    "中学3楼-西走廊-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2488&substream=2" },
+    "中学3楼-北走廊-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2489&substream=2" },
+    "中学3楼-北走廊-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2490&substream=2" },
+    "中学3楼-教师阅览室1": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2492&substream=2" },
+    "中学3楼-教师阅览室2": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2493&substream=2" },
+    "中学3楼-教师阅览室3": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2494&substream=2" },
+    "中学3楼-东走道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2495&substream=2" },
+    "中学3楼-试听阅览室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2496&substream=2" },
+    "中学3楼-东楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2497&substream=2" },
+    "中学3楼-东走道-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2498&substream=2" },
+    "中学3楼-东走道-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%2499&substream=2" },
+    "中学3楼-监控中心": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24100&substream=2" },
+    "中学3楼-网络控制室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24101&substream=2" },
+    "中学3楼-广播室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24102&substream=2" },
+    "中学3楼-东南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24103&substream=2" },
+    "中学3楼-东南平台": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24104&substream=2" },
+    "中学3楼-南走廊-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24105&substream=2" },
+    "中学3楼-南走廊-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24106&substream=2" },
+    "中学3楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24107&substream=2" },
+    "中学3楼-西南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24108&substream=2" },
+    "中学4楼-微机室西北角": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24109&substream=2"
+    },
+    "中学4楼-微机室东南角": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24110&substream=2"
+    },
+    "中学4楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24111&substream=2" },
+    "中学4楼-西北楼梯口-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24112&substream=2"
+    },
+    "中学4楼-西北楼梯口-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24113&substream=2"
+    },
+    "中学4楼-西北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24114&substream=2" },
+    "中学4楼-西走廊-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24115&substream=2" },
+    "中学4楼-西走廊-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24116&substream=2" },
+    "中学4楼-北走廊-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24117&substream=2" },
+    "中学4楼-北走廊-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24118&substream=2" },
+    "中学4楼-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24119&substream=2" },
+    "中学4楼-教师活动室西南角": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24120&substream=2"
+    },
+    "中学4楼-东走道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24121&substream=2" },
+    "中学4楼-学科资料室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24122&substream=2" },
+    "中学4楼-东楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24123&substream=2" },
+    "中学4楼-东走道-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24124&substream=2" },
+    "中学4楼-东走道-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24125&substream=2" },
+    "中学4楼-东南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24126&substream=2" },
+    "中学4楼-东南平台": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24127&substream=2" },
+    "中学4楼-南走廊向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24128&substream=2" },
+    "中学4楼-南走廊向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24129&substream=2" },
+    "中学4楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24130&substream=2" },
+    "中学4楼-西南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24131&substream=2" },
+    "中学5楼-微机室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24132&substream=2" },
+    "中学5楼-微机室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24133&substream=2" },
+    "中学5楼-西北楼梯口-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24134&substream=2"
+    },
+    "中学5楼-西北楼梯口-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24135&substream=2"
+    },
+    "中学5楼-西北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24136&substream=2" },
+    "中学5楼-北走廊-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24137&substream=2" },
+    "中学5楼-北走廊-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24138&substream=2" },
+    "中学5楼-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24139&substream=2" },
+    "中学5楼-学生活动室西南角": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24140&substream=2"
+    },
+    "中学5楼-东走廊北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24141&substream=2" },
+    "中学5楼-西走廊-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24142&substream=2" },
+    "中学5楼-西走廊-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24143&substream=2" },
+    "中学5楼-学生活动室东南角": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24144&substream=2"
+    },
+    "中学5楼-东楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24145&substream=2" },
+    "中学5楼-东走道-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24146&substream=2" },
+    "中学5楼-东走道-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24147&substream=2" },
+    "中学5楼-东南饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24148&substream=2" },
+    "中学5楼-东南平台": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24149&substream=2" },
+    "中学5楼-南走廊-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24150&substream=2" },
+    "中学5楼-南走廊-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24151&substream=2" },
+    "中学5楼-西南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24152&substream=2" },
+    "中学5楼-西南饮水机": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000017%24153&substream=2" },
+    "小学-围墙体育场北-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%240&substream=2"
+    },
+    "小学-北门卫-向外": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%241&substream=2" },
+    "小学-北门卫室内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%242&substream=2" },
+    "小学-北门卫-向内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%243&substream=2" },
+    "小学-体育场西北角-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%244&substream=2" },
+    "小学-东过道-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%245&substream=2" },
+    "小学-体育场西-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%246&substream=2" },
+    "小学-围墙北门卫-向西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%247&substream=2" },
+    "小学-围墙西北角-向东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%248&substream=2" },
+    "小学-围墙西北角-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%249&substream=2" },
+    "小学-围墙西通道-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2410&substream=2" },
+    "小学-围墙西通道-向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2411&substream=2" },
+    "小学-围墙西门卫-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2412&substream=2" },
+    "小学-南通道-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2413&substream=2" },
+    "小学-西门卫-向外": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2414&substream=2" },
+    "小学-西门卫-向内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2415&substream=2" },
+    "小学-西门卫室内": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2416&substream=2" },
+    "小学-西门卫-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2417&substream=2" },
+    "小学-围墙西南角-向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2418&substream=2" },
+    "小学-围墙篮球场南-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2419&substream=2"
+    },
+    "小学-围墙篮球场南-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2420&substream=2"
+    },
+    "小学-围墙水泵房南-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2421&substream=2"
+    },
+    "小学-围墙水泵房南-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2422&substream=2"
+    },
+    "小学-水泵房南-向西北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2423&substream=2" },
+    "小学-体育场西南角-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2424&substream=2" },
+    "小学-看台南过道-球": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2425&substream=2" },
+    "小学-围墙体育场南-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2426&substream=2"
+    },
+    "小学1楼-北过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2427&substream=2"
+    },
+    "小学1楼-北过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2428&substream=2"
+    },
+    "小学1楼-北过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2429&substream=2"
+    },
+    "小学1楼-北过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2430&substream=2"
+    },
+    "小学1楼-东北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2431&substream=2" },
+    "小学1楼-东北楼梯口": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2432&substream=2" },
+    "小学1楼-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2433&substream=2" },
+    "小学1楼-东通道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2434&substream=2" },
+    "小学1楼-东通道南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2435&substream=2" },
+    "小学1楼-东南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2436&substream=2" },
+    "小学1楼-东南楼梯口": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2437&substream=2" },
+    "小学1楼-南过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2438&substream=2"
+    },
+    "小学1楼-南过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2439&substream=2"
+    },
+    "小学1楼-南通道": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2440&substream=2" },
+    "小学1楼-南过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2441&substream=2"
+    },
+    "小学1楼-南过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2442&substream=2"
+    },
+    "小学1楼-中庭西南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2443&substream=2" },
+    "小学1楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2444&substream=2" },
+    "小学1楼-报告厅东北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2445&substream=2" },
+    "小学1楼-报告厅东南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2446&substream=2" },
+    "小学1楼-报告厅西南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2447&substream=2" },
+    "小学1楼-西北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2448&substream=2" },
+    "小学1楼-西通道南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2449&substream=2" },
+    "小学1楼-西南洗手间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2450&substream=2" },
+    "小学1楼-西通道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2451&substream=2" },
+    "小学1楼-中庭西北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2452&substream=2" },
+    "小学1楼-北过道西-向南": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2453&substream=2"
+    },
+    "小学1楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2454&substream=2" },
+    "小学1楼-中庭东北角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2455&substream=2" },
+    "小学1楼-中庭东南角": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2456&substream=2" },
+    "小学2楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2457&substream=2" },
+    "小学2楼-北过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2458&substream=2"
+    },
+    "小学2楼-北过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2459&substream=2"
+    },
+    "小学2楼-北过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2460&substream=2"
+    },
+    "小学2楼-北过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2461&substream=2"
+    },
+    "小学2楼-东北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2462&substream=2" },
+    "小学2楼-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2463&substream=2" },
+    "小学2楼-东过道中-向北": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2464&substream=2"
+    },
+    "小学2楼-东过道中-向南": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2465&substream=2"
+    },
+    "小学2楼-东南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2466&substream=2" },
+    "小学2楼-教师阅览室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2467&substream=2" },
+    "小学2楼-南过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2468&substream=2"
+    },
+    "小学2楼-南过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2469&substream=2"
+    },
+    "小学2楼-南过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2470&substream=2"
+    },
+    "小学2楼-南过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2471&substream=2"
+    },
+    "小学2楼-西南教师休息室": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2472&substream=2"
+    },
+    "小学2楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2473&substream=2" },
+    "小学2楼-西南洗手间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2474&substream=2" },
+    "小学2楼-西过道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2475&substream=2" },
+    "小学3楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2476&substream=2" },
+    "小学3楼-西过道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2477&substream=2" },
+    "小学3楼-北过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2478&substream=2"
+    },
+    "小学3楼-北过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2479&substream=2"
+    },
+    "小学3楼-北过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2480&substream=2"
+    },
+    "小学3楼-北过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2481&substream=2"
+    },
+    "小学3楼-东北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2482&substream=2" },
+    "小学3楼-东北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2483&substream=2" },
+    "小学3楼-东过道中向北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2484&substream=2" },
+    "小学3楼-东过道中向南": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2485&substream=2" },
+    "小学3楼-东南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2486&substream=2" },
+    "小学3楼-党员活动室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2487&substream=2" },
+    "小学3楼-南过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2488&substream=2"
+    },
+    "小学3楼-南过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2489&substream=2"
+    },
+    "小学3楼-南过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2490&substream=2"
+    },
+    "小学3楼-南过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2491&substream=2"
+    },
+    "小学3楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2492&substream=2" },
+    "小学3楼-西南洗手间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2493&substream=2" },
+    "小学4楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2494&substream=2" },
+    "小学4楼-西过道北": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2495&substream=2" },
+    "小学4楼-北过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2496&substream=2"
+    },
+    "小学4楼-北过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2497&substream=2"
+    },
+    "小学4楼-会议室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2498&substream=2" },
+    "小学4楼-北过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%2499&substream=2"
+    },
+    "小学4楼-北过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24100&substream=2"
+    },
+    "小学4楼-东北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24101&substream=2" },
+    "小学4楼-东过道中向北": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24103&substream=2"
+    },
+    "小学4楼-东过道中向南": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24104&substream=2"
+    },
+    "小学4楼-东南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24105&substream=2" },
+    "小学4楼-南过道东-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24106&substream=2"
+    },
+    "小学4楼-南过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24107&substream=2"
+    },
+    "小学4楼-计算机室东南角": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24108&substream=2"
+    },
+    "小学4楼-南过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24109&substream=2"
+    },
+    "小学4楼-南过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24110&substream=2"
+    },
+    "小学4楼-计算机室西北角": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24111&substream=2"
+    },
+    "小学4楼-西南楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24112&substream=2" },
+    "小学5楼-西北楼梯间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24114&substream=2" },
+    "小学5楼-北过道西-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24115&substream=2"
+    },
+    "小学5楼-北过道西-向东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24116&substream=2"
+    },
+    "小学5楼-北过道东-向西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24117&substream=2"
+    },
+    "小学5楼-西北饮水间": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000001%24119&substream=2" },
+    "小学1F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%240&substream=2" },
+    "小学1F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%241&substream=2" },
+    "小学1F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%242&substream=2" },
+    "小学1F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%243&substream=2" },
+    "小学1F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%244&substream=2" },
+    "小学1F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%245&substream=2" },
+    "小学1F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%246&substream=2" },
+    "小学1F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%247&substream=2" },
+    "小学1F北-东5教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%248&substream=2" },
+    "小学1F北-东5教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%249&substream=2" },
+    "小学1F北-东6教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2410&substream=2" },
+    "小学1F北-东6教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2411&substream=2" },
+    "小学1F-图书馆东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2412&substream=2" },
+    "小学1F-图书馆西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2413&substream=2" },
+    "小学1F南-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2414&substream=2" },
+    "小学1F南-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2415&substream=2" },
+    "小学1F南-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2416&substream=2" },
+    "小学1F南-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2417&substream=2" },
+    "小学1F-少先队活动室东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2418&substream=2"
+    },
+    "小学1F-少先队活动室西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2419&substream=2"
+    },
+    "小学2F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2420&substream=2" },
+    "小学2F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2421&substream=2" },
+    "小学2F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2422&substream=2" },
+    "小学2F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2423&substream=2" },
+    "小学2F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2424&substream=2" },
+    "小学2F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2425&substream=2" },
+    "小学2F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2426&substream=2" },
+    "小学2F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2427&substream=2" },
+    "小学2F北-东5教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2428&substream=2" },
+    "小学2F北-东5教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2429&substream=2" },
+    "小学2F北-东6教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2430&substream=2" },
+    "小学2F北-东6教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2431&substream=2" },
+    "小学2F-语音室东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2432&substream=2" },
+    "小学2F-语音室西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2433&substream=2" },
+    "小学2F南-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2434&substream=2" },
+    "小学2F南-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2435&substream=2" },
+    "小学2F南-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2436&substream=2" },
+    "小学2F南-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2437&substream=2" },
+    "小学2F南-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2438&substream=2" },
+    "小学2F南-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2439&substream=2" },
+    "小学2F南-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2440&substream=2" },
+    "小学2F南-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2441&substream=2" },
+    "小学2F南-东5教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2442&substream=2" },
+    "小学2F南-东5教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2443&substream=2" },
+    "小学2F-教师休息室东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2444&substream=2" },
+    "小学2F-教师休息室西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2445&substream=2" },
+    "小学3F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2446&substream=2" },
+    "小学3F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2447&substream=2" },
+    "小学3F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2448&substream=2" },
+    "小学3F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2449&substream=2" },
+    "小学3F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2450&substream=2" },
+    "小学3F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2451&substream=2" },
+    "小学3F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2452&substream=2" },
+    "小学3F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2453&substream=2" },
+    "小学3F北-东5教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2454&substream=2" },
+    "小学3F北-东5教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2455&substream=2" },
+    "小学3F北-东6教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2456&substream=2" },
+    "小学3F北-东6教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2457&substream=2" },
+    "小学3F-科技、综合东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2458&substream=2" },
+    "小学3F-科技、综合西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2459&substream=2" },
+    "小学3F南-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2460&substream=2" },
+    "小学3F南-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2461&substream=2" },
+    "小学3F南-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2462&substream=2" },
+    "小学3F南-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2463&substream=2" },
+    "小学3F南-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2464&substream=2" },
+    "小学3F南-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2465&substream=2" },
+    "小学3F南-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2466&substream=2" },
+    "小学3F南-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2467&substream=2" },
+    "小学3F南-东5教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2468&substream=2" },
+    "小学3F南-东5教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2469&substream=2" },
+    "小学3F南-东6教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2470&substream=2" },
+    "小学3F南-东6教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2471&substream=2" },
+    "小学4F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2472&substream=2" },
+    "小学4F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2473&substream=2" },
+    "小学4F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2474&substream=2" },
+    "小学4F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2475&substream=2" },
+    "小学4F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2476&substream=2" },
+    "小学4F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2477&substream=2" },
+    "小学4F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2478&substream=2" },
+    "小学4F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2479&substream=2" },
+    "小学4F北-东5教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2480&substream=2" },
+    "小学4F北-东5教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2481&substream=2" },
+    "小学4F-舞蹈教室东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2482&substream=2" },
+    "小学4F-舞蹈教室西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2483&substream=2" },
+    "小学4F-音乐教室东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2484&substream=2" },
+    "小学4F-音乐教室西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2485&substream=2" },
+    "小学4F-录播教室东": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2486&substream=2" },
+    "小学4F-录播教室西": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2487&substream=2" },
+    "小学4F-录播观摩室": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2488&substream=2" },
+    "小学4F南-计算机教室2前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2489&substream=2"
+    },
+    "小学4F南-计算机教室2后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2490&substream=2"
+    },
+    "小学4F南-计算机教室1前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2491&substream=2"
+    },
+    "小学5F北-心理咨询室4": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2493&substream=2" },
+    "小学5F北-心理咨询室3": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2494&substream=2" },
+    "小学5F北-心理咨询室2": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2495&substream=2" },
+    "小学5F北-心理咨询室1东": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2496&substream=2"
+    },
+    "小学5F北-心理咨询室1西": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2497&substream=2"
+    },
+    "小学5F北-书法室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2498&substream=2" },
+    "小学5F北-书法室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%2499&substream=2" },
+    "小学5F北-美术室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%24100&substream=2" },
+    "小学5F北-美术室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%24101&substream=2" },
+    "小学5F北-科学实验室前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%24102&substream=2"
+    },
+    "小学5F北-科学实验室后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000007%24103&substream=2"
+    },
+    "中学1F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%240&substream=2" },
+    "中学1F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%241&substream=2" },
+    "中学1F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%242&substream=2" },
+    "中学1F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%243&substream=2" },
+    "中学1F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%244&substream=2" },
+    "中学1F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%245&substream=2" },
+    "中学1F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%246&substream=2" },
+    "中学1F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%247&substream=2" },
+    "中学1F-合班教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%248&substream=2" },
+    "中学1F-合班教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%249&substream=2" },
+    "中学1F-书法教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2410&substream=2" },
+    "中学1F-书法教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2411&substream=2" },
+    "中学1F-美术教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2412&substream=2" },
+    "中学1F-美术教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2413&substream=2" },
+    "中学1F-音乐教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2414&substream=2" },
+    "中学1F-音乐教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2415&substream=2" },
+    "中学2F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2416&substream=2" },
+    "中学2F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2417&substream=2" },
+    "中学2F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2418&substream=2" },
+    "中学2F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2419&substream=2" },
+    "中学2F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2420&substream=2" },
+    "中学2F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2421&substream=2" },
+    "中学2F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2422&substream=2" },
+    "中学2F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2423&substream=2" },
+    "中学2F-录播教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2424&substream=2" },
+    "中学2F-录播教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2425&substream=2" },
+    "中学2F南-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2426&substream=2" },
+    "中学2F南-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2427&substream=2" },
+    "中学2F南-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2428&substream=2" },
+    "中学2F南-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2429&substream=2" },
+    "中学2F南-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2430&substream=2" },
+    "中学2F南-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2431&substream=2" },
+    "中学2F南-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2432&substream=2" },
+    "中学2F南-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2433&substream=2" },
+    "中学3F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2434&substream=2" },
+    "中学3F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2435&substream=2" },
+    "中学3F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2436&substream=2" },
+    "中学3F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2437&substream=2" },
+    "中学3F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2438&substream=2" },
+    "中学3F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2439&substream=2" },
+    "中学3F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2440&substream=2" },
+    "中学3F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2441&substream=2" },
+    "中学3F-微机室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2442&substream=2" },
+    "中学3F-微机室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2443&substream=2" },
+    "中学3F南-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2444&substream=2" },
+    "中学3F南-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2445&substream=2" },
+    "中学3F南-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2446&substream=2" },
+    "中学3F南-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2447&substream=2" },
+    "中学3F南-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2448&substream=2" },
+    "中学3F南-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2449&substream=2" },
+    "中学3F南-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2450&substream=2" },
+    "中学3F南-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2451&substream=2" },
+    "中学4F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2452&substream=2" },
+    "中学4F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2453&substream=2" },
+    "中学4F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2454&substream=2" },
+    "中学4F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2455&substream=2" },
+    "中学4F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2456&substream=2" },
+    "中学4F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2457&substream=2" },
+    "中学4F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2458&substream=2" },
+    "中学4F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2459&substream=2" },
+    "中学4F-微机室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2460&substream=2" },
+    "中学4F-微机室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2461&substream=2" },
+    "中学4F南-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2462&substream=2" },
+    "中学4F南-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2463&substream=2" },
+    "中学4F南-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2464&substream=2" },
+    "中学4F南-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2465&substream=2" },
+    "中学4F南-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2466&substream=2" },
+    "中学4F南-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2467&substream=2" },
+    "中学4F南-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2468&substream=2" },
+    "中学4F南-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2469&substream=2" },
+    "中学4F-生物实验室1前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2470&substream=2" },
+    "中学4F-生物实验室1后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2471&substream=2" },
+    "中学4F-生物实验室2前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2472&substream=2" },
+    "中学4F-生物实验室2后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2473&substream=2" },
+    "中学4F-生物实验室3前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2474&substream=2" },
+    "中学4F-生物实验室3后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2475&substream=2" },
+    "中学4F-化学吊装实验室1前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2476&substream=2"
+    },
+    "中学4F-化学吊装实验室1后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2477&substream=2"
+    },
+    "中学4F-化学通风实验室2前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2478&substream=2"
+    },
+    "中学4F-化学通风实验室2后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2479&substream=2"
+    },
+    "中学4F-化学通风实验室3前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2480&substream=2"
+    },
+    "中学4F-化学通风实验室3后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2481&substream=2"
+    },
+    "中学5F北-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2482&substream=2" },
+    "中学5F北-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2483&substream=2" },
+    "中学5F北-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2484&substream=2" },
+    "中学5F北-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2485&substream=2" },
+    "中学5F北-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2486&substream=2" },
+    "中学5F北-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2487&substream=2" },
+    "中学5F北-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2488&substream=2" },
+    "中学5F北-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2489&substream=2" },
+    "中学5F-微机室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2490&substream=2" },
+    "中学5F-微机室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2491&substream=2" },
+    "中学5F南-东1教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2492&substream=2" },
+    "中学5F南-东1教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2493&substream=2" },
+    "中学5F南-东2教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2494&substream=2" },
+    "中学5F南-东2教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2495&substream=2" },
+    "中学5F南-东3教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2496&substream=2" },
+    "中学5F南-东3教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2497&substream=2" },
+    "中学5F南-东4教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2498&substream=2" },
+    "中学5F南-东4教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%2499&substream=2" },
+    "中学5F-物理电学实验室前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24100&substream=2"
+    },
+    "中学5F-物理电学实验室后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24101&substream=2"
+    },
+    "中学5F-史地教室前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24102&substream=2" },
+    "中学5F-史地教室后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24103&substream=2" },
+    "中学5F-语言教室1前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24104&substream=2" },
+    "中学5F-语言教室1后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24105&substream=2" },
+    "中学5F-物理力学实验室1前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24106&substream=2"
+    },
+    "中学5F-物理力学实验室1后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24107&substream=2"
+    },
+    "中学5F-物理力学实验室2前": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24108&substream=2"
+    },
+    "中学5F-物理力学实验室2后": {
+      "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24109&substream=2"
+    },
+    "中学5F-语言教室2前": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24110&substream=2" },
+    "中学5F-语言教室2后": { "video": "rtsp://192.168.0.6:9090/dss/monitor/params?cameraid=1000008%24111&substream=2" }
+  }
+}

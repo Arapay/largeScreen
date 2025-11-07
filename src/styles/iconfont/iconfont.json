@@ -1,0 +1,30 @@
+{
+  "id": "2506157",
+  "name": "szjz",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "5399024",
+      "name": "关 闭",
+      "font_class": "guanbi1",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "811190",
+      "name": "最小化",
+      "font_class": "zuixiaohua",
+      "unicode": "e6aa",
+      "unicode_decimal": 59050
+    },
+    {
+      "icon_id": "2967574",
+      "name": "最大化",
+      "font_class": "zuidahua",
+      "unicode": "e619",
+      "unicode_decimal": 58905
+    }
+  ]
+}

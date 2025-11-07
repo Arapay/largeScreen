@@ -1,0 +1,89 @@
+/** color */
+$font-color: #fff;
+$font-color-black: #0f1c2f;
+$font-color-number-primary: #6eccfc;
+$font-color-number-light: #6eccfc;
+$font-color-number-prefect: #73d897;
+$font-color-rank: #75d8fe;
+
+/** size */
+$size24: 24px;
+$size28: 28px;
+$size32: 32px;
+$size36: 36px;
+$size42: 42px;
+$size44: 44px;
+$size48: 48px;
+$size50: 50px;
+$size68: 68px;
+$size96: 96px;
+
+/** background fc消防 */
+$background-color: #243f9b;
+$background-color-primary: rgba(33, 70, 112, 0.6);
+$background-color-light: #264f73;
+$background-color-statistic: rgba(53, 88, 157, 0.2);
+$background-color-fc1: #3e7e95;
+$background-color-fc2: #3c4e7c;
+$background-color-fc3: #477468;
+$background-color-fc4: #726c1f;
+$background-color-fc5: #8e8ed2;
+$background-color-fc6: #d1916c;
+$background-color-air: rgba(110, 204, 253, 0.6);
+$background-color-temperature: rgba(134, 166, 255, 0.6);
+$background-color-humidity: rgba(115, 216, 151, 0.6);
+$background-color-pm2: rgba(181, 172, 40, 0.6);
+$background-color-pm10: rgba(154, 132, 237, 0.6);
+$background-color-co2: rgba(226, 152, 102, 0.6);
+$background-color-table: #161765;
+$background-color-table-row: rgba(36, 63, 155, 0.8);
+$background-color-table-row-select: rgba(199, 12, 211, 0.8);
+$background-color-table-cell-selected: rgba(199, 12, 211, 0.8);
+
+/** 渐变 */
+$background-color-start-primary: rgba(29, 55, 208, 0.45); // #1D37D0
+$background-color-end-primary: rgba(110, 150, 252, 0);
+$background-color-start-light: rgba(84, 157, 194, 0.45); // #549DC2
+$background-color-end-light: rgba(84, 157, 194, 0);
+$background-color-start-rank-dark: rgba(19, 27, 90, 1);
+$background-color-end-rank-dark: rgba(10, 0, 97, 0);
+$background-color-start-rank-light: rgba(40, 50, 169, 1);
+$background-color-end-rank-light: rgba(10, 0, 97, 0);
+$background-color-start-plate: #16204e;
+$background-color-end-plate: #253893;
+$background-color-model: #111d43;
+$background-color-model-title: #192c67;
+
+/** charts */
+$color-gauge-background: #364e64;
+$color-gauge-pointer: #7ddcfa;
+$color-gauge-online: #7ddcfa;
+$color-gauge-offline: #d3cb55;
+$color-gauge-error: #dc5e3c;
+
+/** other */
+$border-btn-color-watch: #d3cb55;
+$border-btn-color-add: #5aceff;
+$border-btn-color-primary: #4b8bd1;
+// $border-btn-color: (
+//   watch: #D3CB55,
+//   add: #5ACEFF
+// );
+$border-color-model: #3a62e5;
+$border-color-primary: #243f9b;
+$border-color-light: #6eccfc;
+$border-color-fc1: #92cbe5;
+$border-color-fc2: #8091c2;
+$border-color-fc3: #336154;
+$border-color-fc4: #b4b16d;
+$border-color-fc5: #8f8dd2;
+$border-color-fc6: #d1906f;
+$border-color-air: #6eccfd;
+$border-color-temperature: #86a6ff;
+$border-color-humidity: #73d897;
+$border-color-pm2: #b5ac28;
+$border-color-pm10: #9a84ed;
+$border-color-co2: #e29866;
+$border-width: 2px;
+$radius-small: 8px;
+$radius-large: 20px;
